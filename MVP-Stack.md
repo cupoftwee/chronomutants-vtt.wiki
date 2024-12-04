@@ -1,4 +1,5 @@
 ## DevOps / Deployment
+---
 ### CI/CD - [GitHub Actions](https://github.com/features/actions)
 **Why?** Git-based deployments bake deploy control into standard development cycle, removes overhead/friction. GH Actions are a great way to bake in git-based webhooks into a dev cycle without adding additional services into the architecture. That being said, their risks are:
 A) Its a convenient Microsoft product, best believe its not here for our benefit despite what marketing may want us to think
@@ -7,19 +8,28 @@ C) Scaling up can be costly
  
 **Fallback:** [CircleCI](https://circleci.com/) - Gold standard in CI/CD offerings. Slightly more setup and management, if we hit scale and/or GH Actions are a giant PITA, this is a good fallback.
 
-### Hosting - [Digital Ocean](https://www.digitalocean.com/)
-**Why?** Big corp cloud platform features without big corp cloud lock-in. Basically, because they offer the same level of convenience that Azure, GCP, and AWS do, but aren't those 3 and don't lock us into a DO-specific workflow.
+### Hosting - [Hetzner](https://www.hetzner.com/) 
+**Why?** Cheap and available hosting with no big-cloud lock-in. Essentially, learning the underlying tech, not the marketing features.
 
-**Fallback:** [Hetzner](https://www.hetzner.com/)- cheap, reliable, without many frills. DO is better from a holistic cloud service management perspective, but Hetzner is dead-simple and cheap. Its not first choice as we're optimizing for speed and ease. We should move here if DO ends up being too expensive or too much of a PITA.
+**Fallback:** [Digital Ocean](https://www.digitalocean.com/) - If Hetzner is too much of a PITA, we should try DO as a more convenient fallback that will cost a bit more, but provides Big corp cloud platform features without big corp cloud lock-in.
 
+### Containerization - [k3s](https://k3s.io/)
+**Why?** Same API as kubernetes, but remarkably less expensive and lighter-weight. Gives us access to fantastic tools for container orchestration management, its FOSS, and hey, hetzner guide to make sure its still cheap: https://github.com/vitobotta/hetzner-k3s
 
-## Data Layer
+**Fallback:** [Docker](https://www.docker.com/)- I don't like it, but it does work. Meh.
 
 
 ## Backend
+---
+### Data Layer
+Postgres or some other SQL - we want relational DB experience, chance to write sql
 
+### Backend Language
+
+### Backend Web Framework
 
 ## Frontend
+---
 
 ### Build System
 
