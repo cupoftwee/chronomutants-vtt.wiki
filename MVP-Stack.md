@@ -1,5 +1,4 @@
-## DevOps / Deployment
----
+# DevOps / Deployment
 ### CI/CD - [GitHub Actions](https://github.com/features/actions)
 **Why?** Git-based deployments bake deploy control into standard development cycle, removes overhead/friction. GH Actions are a great way to bake in git-based webhooks into a dev cycle without adding additional services into the architecture. That being said, their risks are:
 A) Its a convenient Microsoft product, best believe its not here for our benefit despite what marketing may want us to think
@@ -18,18 +17,18 @@ C) Scaling up can be costly
 
 **Fallback:** [Docker](https://www.docker.com/)- I don't like it, but it does work. Meh.
 
-
-## Backend
 ---
+# Backend
 ### Data Layer
-Postgres or some other SQL - we want relational DB experience, chance to write sql
+Postgres or SQLite - we want relational DB experience, chance to write sql.
 
 ### Backend Language
 
 ### Backend Web Framework
 
-## Frontend
+
 ---
+# Frontend
 
 ### Build System
 
