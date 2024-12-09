@@ -36,6 +36,7 @@
   * PC character sheet access
   * EZ action builder
   * Dice roller
+  * Clocks management
 * Shared dashboard
   * Doomsday clock
   * Mission objective tracking
